@@ -63,63 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17FMQf",
-        "title": "Lagum | Brasília",
-        "dateStart": "2026-11-29T00:00:00Z",
-        "city": "Brasil",
-        "state": "DF",
-        "venue": "Centro de Convenções Ulysses Guimarães",
-        "artists": [
-            "Lagum"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-lagum-brasilia"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17Fgpb",
-        "title": "GIPSY KINGS® by Diego Baliardo | Suhai Music Hall",
-        "dateStart": "2026-11-29T00:00:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "Suhai Music Hall",
-        "artists": [
-            "Gipsy Kings by Diego Baliardo"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/e67/b5261bbc-8ead-4202-965f-64e181a21e67_TABLET_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/gipsy-kings-by-diego-baliardo-suhai-music-hall"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17Fbe_",
-        "title": "Os Garotin - Cine Lido",
-        "dateStart": "2026-11-29T01:00:00Z",
-        "city": "Brasil",
-        "state": "PR",
-        "venue": "Cine Lido",
-        "artists": [
-            "Os Garotin"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/os-garotin-cine-lido"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17FzfI",
         "title": "Gipsy Kings part. Sidney Magal | Qualistage",
         "dateStart": "2026-11-30T00:30:00Z",
@@ -936,5 +879,43 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/a/57a/67cefd34-cd13-49ff-8338-10104309c57a_SOURCE",
         "ticketUrl": "https://www.ticketmaster.com.br/event/lollapaloozabr"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17F3_b",
+        "title": "Louis Tomlinson: How Did We Get Here? Latin American Tour",
+        "dateStart": "2027-04-07T00:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Suhai Music Hall",
+        "artists": [
+            "Louis Tomlinson"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/68c/b3dcece4-12b0-4210-8bb1-a0a36478768c_CUSTOM.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/vg-louis-tomlinson"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17af_0",
+        "title": "Pixies | Curitiba",
+        "dateStart": "2027-04-08T00:30:00Z",
+        "city": "Brasil",
+        "state": "PR",
+        "venue": "Live Curitiba",
+        "artists": [
+            "Pixies"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/f70/ebf9681f-d70f-443b-87d4-7367c10e6f70_RECOMENDATION_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/pixies-curitiba"
     }
 ]
