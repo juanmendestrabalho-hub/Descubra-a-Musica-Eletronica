@@ -63,26 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17FzfI",
-        "title": "Gipsy Kings part. Sidney Magal | Qualistage",
-        "dateStart": "2026-11-30T00:30:00Z",
-        "city": "Rio de Janeiro",
-        "state": "RJ",
-        "venue": "Qualistage",
-        "artists": [
-            "Gipsy Kings by Diego Baliardo",
-            "Sidney Magal"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/e67/b5261bbc-8ead-4202-965f-64e181a21e67_TABLET_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/gipsy-kings-part-sidney-magal-qualistage"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17FMQv",
         "title": "Daniel Caesar: Son Of Spergy Tour",
         "dateStart": "2026-12-03T00:00:00Z",
@@ -917,5 +897,24 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/a/f70/ebf9681f-d70f-443b-87d4-7367c10e6f70_RECOMENDATION_16_9.jpg",
         "ticketUrl": "https://www.ticketmaster.com.br/event/pixies-curitiba"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17aFJ6",
+        "title": "Criolo: Nó na Orelha 15 Anos | Belo Horizonte",
+        "dateStart": "2027-04-11T00:00:00Z",
+        "city": "Brasil",
+        "state": "MG",
+        "venue": "Arena Hall BH",
+        "artists": [
+            "Criolo"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_ARTIST_PAGE_3_2.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-criolo-belo-horizonte"
     }
 ]
