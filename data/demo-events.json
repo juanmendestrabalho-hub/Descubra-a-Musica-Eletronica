@@ -253,6 +253,25 @@
         "ticketUrl": "https://www.ticketmaster.com.br/event/maria-rita-redescobrir-vol-2--joao-pessoa-venda-geral"
     },
     {
+        "id": "tm_ZFIMVHtnMZ17Fxed",
+        "title": "Kid Abelha | Rio de Janeiro",
+        "dateStart": "2026-12-11T23:00:00Z",
+        "city": "Brasil",
+        "state": "RJ",
+        "venue": "Brava Arena Jockey",
+        "artists": [
+            "Kid Abelha"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/c/f50/96fa13be-e395-429b-8558-a51bb9054f50_105951_TABLET_LANDSCAPE_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/kid-abelha-rio-de-janeiro-data-extra"
+    },
+    {
         "id": "tm_ZFIMVHtnMZ17FMQK",
         "title": "Lagum | Porto Alegre",
         "dateStart": "2026-12-12T00:30:00Z",
@@ -686,7 +705,7 @@
         ],
         "priceMin": null,
         "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/bc0/8341ed56-92be-4c3a-a4d2-7f1e76f09bc0_CUSTOM.jpg",
+        "image": "https://s1.ticketm.net/dam/a/25a/909bcff8-e167-43c9-9dfa-24e77f1af25a_SOURCE",
         "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-foo-fighters-belo-horizonte"
     },
     {
@@ -724,7 +743,7 @@
         ],
         "priceMin": null,
         "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/bc0/8341ed56-92be-4c3a-a4d2-7f1e76f09bc0_CUSTOM.jpg",
+        "image": "https://s1.ticketm.net/dam/a/25a/909bcff8-e167-43c9-9dfa-24e77f1af25a_SOURCE",
         "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-foo-fighters-sao-paulo"
     },
     {
@@ -819,7 +838,7 @@
         ],
         "priceMin": null,
         "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_EVENT_DETAIL_PAGE_16_9.jpg",
+        "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
         "ticketUrl": "https://www.ticketmaster.com.br/event/calema-tokio-marine-hall"
     },
     {
@@ -897,24 +916,5 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/a/f70/ebf9681f-d70f-443b-87d4-7367c10e6f70_RECOMENDATION_16_9.jpg",
         "ticketUrl": "https://www.ticketmaster.com.br/event/pixies-curitiba"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17aFJ6",
-        "title": "Criolo: Nó na Orelha 15 Anos | Belo Horizonte",
-        "dateStart": "2027-04-11T00:00:00Z",
-        "city": "Brasil",
-        "state": "MG",
-        "venue": "Arena Hall BH",
-        "artists": [
-            "Criolo"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_ARTIST_PAGE_3_2.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-criolo-belo-horizonte"
     }
 ]
