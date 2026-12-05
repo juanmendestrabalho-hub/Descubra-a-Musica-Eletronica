@@ -63,63 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17ae03",
-        "title": "Guilherme Arantes | Brava Arena Jockey",
-        "dateStart": "2026-12-04T23:00:00Z",
-        "city": "Brasil",
-        "state": "RJ",
-        "venue": "Brava Arena Jockey",
-        "artists": [
-            null
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_RETINA_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/guilherme-arantes-brava-arena-jockey"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17abFd",
-        "title": "Hey Jude: Especial Revolver Na Íntegra | The Cavern Club",
-        "dateStart": "2026-12-05T00:30:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "The Cavern Club",
-        "artists": [
-            "Hey Jude"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/hey-jude-especial-revolver-na-integra-the-cavern-club"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17avQb",
-        "title": "Geriatricus | Qualistage",
-        "dateStart": "2026-12-05T00:30:00Z",
-        "city": "Rio de Janeiro",
-        "state": "RJ",
-        "venue": "Qualistage",
-        "artists": [
-            null
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_RETINA_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/geriatricus-qualistage"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17aa7a",
         "title": "Capital Inicial | Brava Arena Jockey",
         "dateStart": "2026-12-05T23:00:00Z",
@@ -861,6 +804,25 @@
         "ticketUrl": "https://www.ticketmaster.com.br/event/lollapaloozabr"
     },
     {
+        "id": "tm_ZFIMVHtnMZ17aM-F",
+        "title": "Queens of the Stone Age: Perfecth World Tour | Curitiba",
+        "dateStart": "2027-03-21T21:30:00Z",
+        "city": "Brasil",
+        "state": "PR",
+        "venue": "Pedreira Paulo Leminski",
+        "artists": [
+            "Queens of the Stone Age"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/311/dc6fc9a7-7643-4c5c-a470-f3b850c67311_CUSTOM.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/queens-of-the-stone-age-venda-geral"
+    },
+    {
         "id": "tm_ZFIMVHtnMZ17F3_b",
         "title": "Louis Tomlinson: How Did We Get Here? Latin American Tour",
         "dateStart": "2027-04-07T00:00:00Z",
@@ -916,5 +878,43 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_ARTIST_PAGE_3_2.jpg",
         "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-criolo-belo-horizonte"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17af_P",
+        "title": "Ana Gabriel | São Paulo",
+        "dateStart": "2027-04-11T00:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Tokio Marine Hall",
+        "artists": [
+            "Ana Gabriel"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/b74/d277f911-78a0-44d1-a333-974805054b74_RECOMENDATION_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/ana-gabriel-sao-paulo"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17aOC7",
+        "title": "Till Lindemann | São Paulo",
+        "dateStart": "2027-04-17T00:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Tokio Marine Hall",
+        "artists": [
+            "Till Lindemann"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/e81/24a9ca15-4546-40e6-b74f-5cc43c003e81_RECOMENDATION_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/vg-till-lindemann"
     }
 ]
