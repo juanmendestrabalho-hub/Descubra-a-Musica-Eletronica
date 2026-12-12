@@ -63,44 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17Fxed",
-        "title": "Kid Abelha | Rio de Janeiro",
-        "dateStart": "2026-12-11T23:00:00Z",
-        "city": "Brasil",
-        "state": "RJ",
-        "venue": "Brava Arena Jockey",
-        "artists": [
-            "Kid Abelha"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/f50/96fa13be-e395-429b-8558-a51bb9054f50_105951_TABLET_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/kid-abelha-rio-de-janeiro-data-extra"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17FMQK",
-        "title": "Lagum | Porto Alegre",
-        "dateStart": "2026-12-12T00:30:00Z",
-        "city": "Brasil",
-        "state": "RS",
-        "venue": "Auditório Araújo Vianna",
-        "artists": [
-            "Lagum"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-lagum-porto-alegre"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17FMQo",
         "title": "Lagum | Florianópolis",
         "dateStart": "2026-12-12T23:00:00Z",
@@ -897,5 +859,43 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/a/d64/4ac77bd9-91c9-4775-98e1-278306c6ad64_ARTIST_PAGE_3_2.jpg",
         "ticketUrl": "https://www.ticketmaster.com.br/event/vg-capital-inicial"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17aobZ",
+        "title": "Paula Fernandes | Qualistage",
+        "dateStart": "2027-06-06T00:30:00Z",
+        "city": "Rio de Janeiro",
+        "state": "RJ",
+        "venue": "Qualistage",
+        "artists": [
+            "Paula Fernandes"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dbimages/194945a.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/paula-fernandes-no-qualistage"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17ag7x",
+        "title": "Sandy e Junior | São Paulo",
+        "dateStart": "2027-07-01T22:30:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Allianz Parque",
+        "artists": [
+            "Sandy & Junior"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/vg-sandy-junior"
     }
 ]
