@@ -63,28 +63,9 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17FMQo",
-        "title": "Lagum | Florianópolis",
-        "dateStart": "2026-12-12T23:00:00Z",
-        "city": "Brasil",
-        "state": "SC",
-        "venue": "P12 (Parador 12)",
-        "artists": [
-            "Lagum"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-lagum-florianopolis"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17FoA8",
+        "id": "tm_ZFIMVHtnMZ17F3pb",
         "title": "Djavan: 50 Anos Só Sucessos - São Paulo",
-        "dateStart": "2026-12-12T23:00:00Z",
+        "dateStart": "2026-12-13T23:00:00Z",
         "city": "Brasil",
         "state": "SP",
         "venue": "Mercado Livre Arena Pacaembu",
@@ -98,83 +79,7 @@
         "priceMin": null,
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/a/52a/ee9889b6-3eaf-4457-93cd-f311c0d6b52a_1802351_RETINA_PORTRAIT_3_2.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-djavan-50-anos-so-sucessos-sao-paulo"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17aA0t",
-        "title": "Pitty | Ribeirão Preto",
-        "dateStart": "2026-12-12T23:00:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "CHF Espaço Cultural",
-        "artists": [
-            "Pitty"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/pitty-ribeirao-preto"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17aKu4",
-        "title": "Jota Quest: Segue o Baile | Rio de Janeiro",
-        "dateStart": "2026-12-12T23:00:00Z",
-        "city": "Brasil",
-        "state": "RJ",
-        "venue": "Brava Arena Jockey",
-        "artists": [
-            "Jota Quest"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_RETINA_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/jota-quest-rio-de-janeiro"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17FwGb",
-        "title": "Roupa Nova | Ribeirão Preto",
-        "dateStart": "2026-12-13T00:00:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "Multiplan Hall Ribeirão Shopping",
-        "artists": [
-            "Roupa Nova"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/2af/a6817216-a09a-4f95-841f-4137cbb6c2af_1847831_RETINA_PORTRAIT_3_2.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/roupa-nova-ribeirao-preto"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17FExf",
-        "title": "Mauricio Manieri no Qualistage | RJ",
-        "dateStart": "2026-12-13T00:30:00Z",
-        "city": "Rio de Janeiro",
-        "state": "RJ",
-        "venue": "Qualistage",
-        "artists": [
-            "Maurício Manieri"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_TABLET_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/mauricio-manieri-2026-no-qualistage-rj"
+        "ticketUrl": "https://www.ticketmaster.com.br/event/pre-venda-bb-djavan-50-anos-so-sucessos-sao-paulo-13"
     },
     {
         "id": "tm_ZFIMVHtnMZ17FMQ8",
@@ -897,5 +802,24 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
         "ticketUrl": "https://www.ticketmaster.com.br/event/vg-sandy-junior"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ177s_E",
+        "title": "The Town Club 2027",
+        "dateStart": "2027-08-01T03:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Autódromo de Interlagos",
+        "artists": [
+            "The Town"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/thetownclub-2027"
     }
 ]
