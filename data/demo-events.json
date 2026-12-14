@@ -63,44 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17F3pb",
-        "title": "Djavan: 50 Anos Só Sucessos - São Paulo",
-        "dateStart": "2026-12-13T23:00:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "Mercado Livre Arena Pacaembu",
-        "artists": [
-            "Djavan"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/52a/ee9889b6-3eaf-4457-93cd-f311c0d6b52a_1802351_RETINA_PORTRAIT_3_2.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/pre-venda-bb-djavan-50-anos-so-sucessos-sao-paulo-13"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17FMQ8",
-        "title": "Lagum | Curitiba",
-        "dateStart": "2026-12-14T01:00:00Z",
-        "city": "Brasil",
-        "state": "PR",
-        "venue": "Cine Lido",
-        "artists": [
-            "Lagum"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-lagum-curitiba"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17ae08",
         "title": "Lenine | Brava Arena Jockey",
         "dateStart": "2026-12-18T23:00:00Z",
@@ -821,5 +783,24 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
         "ticketUrl": "https://www.ticketmaster.com.br/event/thetownclub-2027"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17aabU",
+        "title": "Hilary Duff: the lucky me tour",
+        "dateStart": "2027-08-14T00:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Espaço Unimed -  AVCB nº774465-Alvará de Funcionamento 2024/05734-00",
+        "artists": [
+            "Hilary Duff"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/79d/8bcf830c-6388-4fad-b488-75ade6e3179d_SOURCE",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/vg-hilary-duff"
     }
 ]
