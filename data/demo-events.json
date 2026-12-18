@@ -234,6 +234,25 @@
         "ticketUrl": "https://www.ticketmaster.com.br/event/geraldo-azevedo-e-elba-ramalho-brava-arena-jockey"
     },
     {
+        "id": "tm_ZFIMVHtnMZ17a3k4",
+        "title": "Ms. Lauryn Hill & Wyclef Jean Celebrate 30 years of Fugees: The Score",
+        "dateStart": "2027-01-17T00:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Allianz Parque",
+        "artists": [
+            "Ms. Lauryn Hill & The Fugees"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/cf5/b2a61259-5ef3-4c3c-be87-2138eaf62cf5_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees"
+    },
+    {
         "id": "tm_ZFIMVHtnMZ17apkZ",
         "title": "Saint Levant | São Paulo",
         "dateStart": "2027-01-24T23:00:00Z",
@@ -481,6 +500,25 @@
         "ticketUrl": "https://www.ticketmaster.com.br/event/calema-tokio-marine-hall"
     },
     {
+        "id": "tm_ZFIMVHtnMZ17ab3Z",
+        "title": "Emicida | Qualistage",
+        "dateStart": "2027-03-14T01:00:00Z",
+        "city": "Rio de Janeiro",
+        "state": "RJ",
+        "venue": "Qualistage",
+        "artists": [
+            "Emicida"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/fe9/569a6262-3016-4c6d-8624-30ef49c2efe9_RETINA_LANDSCAPE_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/emicida-qualistage"
+    },
+    {
         "id": "tm_ZFIMVHtnMZ17a4O_",
         "title": "Gang of Four | Cine Lido",
         "dateStart": "2027-03-15T00:00:00Z",
@@ -614,6 +652,25 @@
         "ticketUrl": "https://www.ticketmaster.com.br/event/ana-gabriel-sao-paulo"
     },
     {
+        "id": "tm_ZFIMVHtnMZ17aSf8",
+        "title": "Rick Wakeman | Tokio Marine Hall",
+        "dateStart": "2027-04-15T00:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Tokio Marine Hall",
+        "artists": [
+            "Rick Wakeman"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/9f9/3b076758-a52d-4bfe-ab3c-001ac8d919f9_1460141_TABLET_LANDSCAPE_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/rick-wakeman-tokio-marine-hall"
+    },
+    {
         "id": "tm_ZFIMVHtnMZ17aOC7",
         "title": "Till Lindemann | São Paulo",
         "dateStart": "2027-04-17T00:00:00Z",
@@ -690,6 +747,25 @@
         "ticketUrl": "https://www.ticketmaster.com.br/event/venda-geral-kid-abelha-porto-alegre-araujo-vianna-30-04"
     },
     {
+        "id": "tm_ZFIMVHtnMZ17aMOS",
+        "title": "Daniel Boaventura | Tokio Marine Hall",
+        "dateStart": "2027-05-09T00:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Tokio Marine Hall",
+        "artists": [
+            "Daniel Boaventura"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/c/efe/3c52b28b-0180-4ddc-b4f3-72e93ea06efe_105451_EVENT_DETAIL_PAGE_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/daniel-boaventura-tokio-marine-hall"
+    },
+    {
         "id": "tm_ZFIMVHtnMZ17aFJk",
         "title": "Criolo: Nó na Orelha 15 Anos | São Paulo",
         "dateStart": "2027-05-09T00:30:00Z",
@@ -764,43 +840,5 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
         "ticketUrl": "https://www.ticketmaster.com.br/event/vg-sandy-junior"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ177s_E",
-        "title": "The Town Club 2027",
-        "dateStart": "2027-08-01T03:00:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "Autódromo de Interlagos",
-        "artists": [
-            "The Town"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/thetownclub-2027"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17aabU",
-        "title": "Hilary Duff: the lucky me tour",
-        "dateStart": "2027-08-14T00:00:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "Espaço Unimed -  AVCB nº774465-Alvará de Funcionamento 2024/05734-00",
-        "artists": [
-            "Hilary Duff"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/79d/8bcf830c-6388-4fad-b488-75ade6e3179d_SOURCE",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/vg-hilary-duff"
     }
 ]
