@@ -63,44 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17ae08",
-        "title": "Lenine | Brava Arena Jockey",
-        "dateStart": "2026-12-18T23:00:00Z",
-        "city": "Brasil",
-        "state": "RJ",
-        "venue": "Brava Arena Jockey",
-        "artists": [
-            "Lenine"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_RETINA_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/lenine-brava-arena-jockey"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17afeZ",
-        "title": "Ozzmosis | The Cavern Club",
-        "dateStart": "2026-12-19T00:30:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "The Cavern Club",
-        "artists": [
-            "Ozzmosis"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/fe2/4dea843f-9d27-42d1-a4c7-4124cc69cfe2_RECOMENDATION_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/ozzmosis-the-cavern-club"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17Ff8_",
         "title": "Maria Rita: Redescobrir Vol. 2 - Porto Alegre",
         "dateStart": "2026-12-20T00:00:00Z",
