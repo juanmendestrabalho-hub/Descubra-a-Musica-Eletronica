@@ -63,82 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17Ff8_",
-        "title": "Maria Rita: Redescobrir Vol. 2 - Porto Alegre",
-        "dateStart": "2026-12-20T00:00:00Z",
-        "city": "Brasil",
-        "state": "RS",
-        "venue": "Auditório Araújo Vianna",
-        "artists": [
-            "Maria Rita"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_ARTIST_PAGE_3_2.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/maria-rita-porto-alegre"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17aKuf",
-        "title": "Jota Quest: Segue o Baile | São Paulo",
-        "dateStart": "2026-12-20T00:00:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "Suhai Music Hall",
-        "artists": [
-            "Jota Quest"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_RETINA_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/jota-quest-sao-paulo"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17afGM",
-        "title": "Ney Matogrosso | Bloco na Rua",
-        "dateStart": "2026-12-20T00:00:00Z",
-        "city": "Brasil",
-        "state": "SP",
-        "venue": "Multiplan Hall Ribeirão Shopping",
-        "artists": [
-            "Ney Matogrosso"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/fcd/03b354d3-845d-4572-982a-c17d11b24fcd_1824721_TABLET_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/ney-matogrosso-bloco-de-rua"
-    },
-    {
-        "id": "tm_ZFIMVHtnMZ17aob7",
-        "title": "Di Ferrero e Charlie Brown Jr. | Qualistage",
-        "dateStart": "2026-12-20T01:00:00Z",
-        "city": "Rio de Janeiro",
-        "state": "RJ",
-        "venue": "Qualistage",
-        "artists": [
-            null
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/di-ferrero-e-charlie-brown-jr-qualistage"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17FtZg",
         "title": "Rodrigo Teaser no Qualistage | RJ",
         "dateStart": "2026-12-20T22:00:00Z",
@@ -802,5 +726,62 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
         "ticketUrl": "https://www.ticketmaster.com.br/event/vg-sandy-junior"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17aUP_",
+        "title": "Sandy e Junior | São Paulo | Nubank Parque",
+        "dateStart": "2027-07-29T22:30:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Allianz Parque",
+        "artists": [
+            "Sandy & Junior"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/vg-sandy-junior"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ177s_E",
+        "title": "The Town Club 2027",
+        "dateStart": "2027-08-01T03:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Autódromo de Interlagos",
+        "artists": [
+            "The Town"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/thetownclub-2027"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17aabU",
+        "title": "Hilary Duff: the lucky me tour",
+        "dateStart": "2027-08-14T00:00:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "Espaço Unimed -  AVCB nº774465-Alvará de Funcionamento 2024/05734-00",
+        "artists": [
+            "Hilary Duff"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/79d/8bcf830c-6388-4fad-b488-75ade6e3179d_SOURCE",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/vg-hilary-duff"
     }
 ]
