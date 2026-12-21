@@ -63,25 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17FtZg",
-        "title": "Rodrigo Teaser no Qualistage | RJ",
-        "dateStart": "2026-12-20T22:00:00Z",
-        "city": "Rio de Janeiro",
-        "state": "RJ",
-        "venue": "Qualistage",
-        "artists": [
-            "Rodrigo Teaser"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/b90/eae4e593-edbb-4135-8c02-3d29ce0dcb90_1246031_RETINA_PORTRAIT_3_2.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/rodrigo-teaser-no-qualistage-dezembro-rj"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17a4-w",
         "title": "Ensaio de Bateria do Monobloco | Brava Arena Jockey",
         "dateStart": "2026-12-26T23:00:00Z",
