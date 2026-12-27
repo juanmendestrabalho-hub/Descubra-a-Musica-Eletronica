@@ -63,25 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17a4-w",
-        "title": "Ensaio de Bateria do Monobloco | Brava Arena Jockey",
-        "dateStart": "2026-12-26T23:00:00Z",
-        "city": "Brasil",
-        "state": "RJ",
-        "venue": "Brava Arena Jockey",
-        "artists": [
-            "Monobloco"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/a/4fb/a0c237f6-8de4-4404-a45f-0c8f688974fb_1699371_TABLET_LANDSCAPE_3_2.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/ensaio-de-bateria-do-monobloco-brava-arena-jockey"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17aaaS",
         "title": "Geraldo Azevedo e Elba Ramalho | Brava Arena Jockey",
         "dateStart": "2026-12-27T23:00:00Z",
@@ -764,5 +745,24 @@
         "ticketStatus": "available",
         "image": "https://s1.ticketm.net/dam/a/79d/8bcf830c-6388-4fad-b488-75ade6e3179d_SOURCE",
         "ticketUrl": "https://www.ticketmaster.com.br/event/vg-hilary-duff"
+    },
+    {
+        "id": "tm_ZFIMVHtnMZ17azP4",
+        "title": "Sandy e Junior | São Paulo | Morumbis",
+        "dateStart": "2027-09-24T22:30:00Z",
+        "city": "Brasil",
+        "state": "SP",
+        "venue": "MorumBis",
+        "artists": [
+            "Sandy & Junior"
+        ],
+        "genres": [
+            "Eletrônica",
+            "Festival"
+        ],
+        "priceMin": null,
+        "ticketStatus": "available",
+        "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+        "ticketUrl": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis"
     }
 ]
