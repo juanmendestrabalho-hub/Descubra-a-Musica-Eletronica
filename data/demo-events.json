@@ -63,25 +63,6 @@
         "ticketUrl": "https://q2ingressos.com.br"
     },
     {
-        "id": "tm_ZFIMVHtnMZ17aaaS",
-        "title": "Geraldo Azevedo e Elba Ramalho | Brava Arena Jockey",
-        "dateStart": "2026-12-27T23:00:00Z",
-        "city": "Brasil",
-        "state": "RJ",
-        "venue": "Brava Arena Jockey",
-        "artists": [
-            "Geraldo Azevedo"
-        ],
-        "genres": [
-            "Eletrônica",
-            "Festival"
-        ],
-        "priceMin": null,
-        "ticketStatus": "available",
-        "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_RETINA_LANDSCAPE_16_9.jpg",
-        "ticketUrl": "https://www.ticketmaster.com.br/event/geraldo-azevedo-e-elba-ramalho-brava-arena-jockey"
-    },
-    {
         "id": "tm_ZFIMVHtnMZ17a3k4",
         "title": "Ms. Lauryn Hill & Wyclef Jean Celebrate 30 years of Fugees: The Score",
         "dateStart": "2027-01-17T00:00:00Z",
